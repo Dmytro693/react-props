@@ -1,0 +1,23 @@
+.main {
+  padding: 30px 0 50px;
+}
+
+.main-title {
+  text-align: center;
+  margin: 0 0 10px;
+  font-size: 34px;
+  color: #0f172a;
+}
+
+.main-subtitle {
+  text-align: center;
+  margin: 0 0 30px;
+  color: #475569;
+  font-size: 18px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
